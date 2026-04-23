@@ -1,0 +1,86 @@
+# depslib dependency file v1.0
+1776883744 source:c:\users\joaquin\documents\progutn\viajes intergalacticos\cargarcadena.cpp
+	<iostream>
+	<cstring>
+
+1776892114 source:c:\users\joaquin\documents\progutn\viajes intergalacticos\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1776892084 c:\users\joaquin\documents\progutn\viajes intergalacticos\fecha.h
+
+1776894905 source:c:\users\joaquin\documents\progutn\viajes intergalacticos\main.cpp
+	<iostream>
+	"Persona.h"
+	"Pasajeros.h"
+
+1776892199 c:\users\joaquin\documents\progutn\viajes intergalacticos\persona.h
+	"Fecha.h"
+
+1776894849 source:c:\users\joaquin\documents\progutn\viajes intergalacticos\pasajeros.cpp
+	<iostream>
+	"Pasajeros.h"
+
+1776892733 source:c:\users\joaquin\documents\progutn\viajes intergalacticos\persona.cpp
+	<iostream>
+	"cstring"
+	"cargarCadena.h"
+	"Persona.h"
+
+1776883744 c:\users\joaquin\documents\progutn\viajes intergalacticos\cargarcadena.h
+
+1776894530 c:\users\joaquin\documents\progutn\viajes intergalacticos\pasajeros.h
+	"Persona.h"
+
+1776883746 source:c:\users\alumno\desktop\viajes intergalacticos\cargarcadena.cpp
+	<iostream>
+	<cstring>
+
+1776892116 source:c:\users\alumno\desktop\viajes intergalacticos\fecha.cpp
+	<iostream>
+	"Fecha.h"
+
+1776892086 c:\users\alumno\desktop\viajes intergalacticos\fecha.h
+
+1776892734 source:c:\users\alumno\desktop\viajes intergalacticos\persona.cpp
+	<iostream>
+	"cstring"
+	"cargarCadena.h"
+	"Persona.h"
+
+1776883746 c:\users\alumno\desktop\viajes intergalacticos\cargarcadena.h
+
+1776892200 c:\users\alumno\desktop\viajes intergalacticos\persona.h
+	"Fecha.h"
+
+1776952983 source:c:\users\alumno\desktop\viajes intergalacticos\main.cpp
+	<iostream>
+	"Persona.h"
+	"Pasajeros.h"
+	"Capitanes.h"
+	"Viajes.h"
+	"Destino.h"
+
+1776947287 c:\users\alumno\desktop\viajes intergalacticos\pasajeros.h
+	"Persona.h"
+
+1776947278 source:c:\users\alumno\desktop\viajes intergalacticos\pasajeros.cpp
+	<iostream>
+	"Pasajeros.h"
+
+1776949526 source:c:\users\alumno\desktop\viajes intergalacticos\viajes.cpp
+	<iostream>
+	"Viajes.h"
+
+1776948991 c:\users\alumno\desktop\viajes intergalacticos\viajes.h
+
+1776947536 source:c:\users\alumno\desktop\viajes intergalacticos\capitanes.cpp
+	<iostream>
+	"Capitanes.h"
+	"Persona.h"
+
+1776947471 c:\users\alumno\desktop\viajes intergalacticos\capitanes.h
+	"Persona.h"
+
+1776952125 c:\users\alumno\desktop\viajes intergalacticos\destino.h
+
